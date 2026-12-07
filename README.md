@@ -1,0 +1,2 @@
+# applockmac
+MacOS Apps Lock
